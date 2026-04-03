@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { Mail, Github, Linkedin, Send } from 'lucide-react';
+import { Mail, Send } from 'lucide-react';
 
 export default function Contact() {
   return (
@@ -18,18 +18,6 @@ export default function Contact() {
                   <Mail size={20} />
                 </div>
                 <span>ay981024@gmail.com</span>
-              </a>
-              <a href="https://github.com" target="_blank" rel="noreferrer" className="flex items-center gap-4 hover:translate-x-2 transition-transform">
-                <div className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center">
-                  <Github size={20} />
-                </div>
-                <span>github.com/ayushyadav</span>
-              </a>
-              <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="flex items-center gap-4 hover:translate-x-2 transition-transform">
-                <div className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center">
-                  <Linkedin size={20} />
-                </div>
-                <span>linkedin.com/in/ayushyadav</span>
               </a>
             </div>
           </div>

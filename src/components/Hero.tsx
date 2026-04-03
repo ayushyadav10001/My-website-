@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { Github, Linkedin, Mail, Download } from 'lucide-react';
+import { Mail, Download } from 'lucide-react';
 
 export default function Hero() {
   return (
@@ -47,12 +47,6 @@ export default function Hero() {
           </div>
           
           <div className="mt-16 flex items-center justify-center gap-8 text-slate-400">
-            <a href="https://github.com" target="_blank" rel="noreferrer" className="hover:text-blue-400 transition-colors">
-              <Github size={24} />
-            </a>
-            <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="hover:text-blue-400 transition-colors">
-              <Linkedin size={24} />
-            </a>
             <a href="mailto:ay981024@gmail.com" className="hover:text-blue-400 transition-colors">
               <Mail size={24} />
             </a>
