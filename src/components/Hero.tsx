@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { Mail, Download } from 'lucide-react';
+import { Mail } from 'lucide-react';
 
 export default function Hero() {
   return (
@@ -36,14 +36,6 @@ export default function Hero() {
             >
               Explore My Journey
             </motion.a>
-            <motion.button
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              className="px-8 py-4 glass rounded-xl font-semibold flex items-center gap-2 hover:bg-white/10 transition-all"
-            >
-              <Download size={20} />
-              Download Resume
-            </motion.button>
           </div>
           
           <div className="mt-16 flex items-center justify-center gap-8 text-slate-400">
